@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cicih Paramita — Junior Technical Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ LOADING SCREEN ============ -->
+<div id="loader" class="loader">
+  <div class="loader-inner">
+    <div class="loader-node loader-node--you">
+      <span>CP</span>
+    </div>
+    <svg class="loader-lines" viewBox="0 0 320 120">
+      <line x1="160" y1="60" x2="40" y2="20" class="loader-line" />
+      <line x1="160" y1="60" x2="280" y2="20" class="loader-line" />
+      <line x1="160" y1="60" x2="40" y2="100" class="loader-line" />
+      <line x1="160" y1="60" x2="280" y2="100" class="loader-line" />
+    </svg>
+    <div class="loader-node loader-node--n1" style="top:8%; left:6%;">LAN</div>
+    <div class="loader-node loader-node--n2" style="top:8%; right:6%;">TCP/IP</div>
+    <div class="loader-node loader-node--n3" style="bottom:8%; left:6%;">OS</div>
+    <div class="loader-node loader-node--n4" style="bottom:8%; right:6%;">SUPPORT</div>
+  </div>
+  <p class="loader-text"><span id="loader-status">Establishing connection</span><span id="loader-dots">...</span></p>
+  <div class="loader-bar"><div class="loader-bar-fill" id="loaderBarFill"></div></div>
+  <p class="loader-percent" id="loaderPercent">0%</p>
+</div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo">Cicih<span class="logo-dot">.</span>Paramita</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn-primary btn-small">Get In Touch</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Class of 2026 · Open to Work</p>
+        <h1>Ready to Support.<br>Ready to <span class="text-accent">Solve.</span></h1>
+        <p class="hero-desc">Fresh graduate of SMK Hasyim Asy'ari Bojong majoring in Computer Network Engineering &amp; Telecommunications. Aspiring Junior Technical Support with a solid foundation in networking, troubleshooting, and system maintenance.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Get In Touch <span aria-hidden="true">→</span></a>
+          <a href="#experience" class="btn btn-ghost">View Experience</a>
+        </div>
+        <div class="hero-tags">
+          <span>✔ Certified Junior Technical Support (BNSP)</span>
+          <span>✔ Hands-on Internship Experience</span>
+          <span>✔ Detail-Oriented &amp; Reliable</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-photo-wrap">
+          <img src="profile.png" alt="Portrait of Cicih Paramita" class="hero-photo">
+        </div>
+        <div class="floating-badge fb-1">
+          <span class="fb-icon">🌐</span> LAN &amp; IP Addressing
+        </div>
+        <div class="floating-badge fb-2">
+          <span class="fb-icon">🖥️</span> Windows / Linux
+        </div>
+        <div class="floating-badge fb-3">
+          <span class="fb-icon">🛠️</span> Hardware Troubleshooting
+        </div>
+        <div class="floating-badge fb-4">
+          <span class="fb-icon">📋</span> BNSP Certified
+        </div>
+        <svg class="hero-network-lines" viewBox="0 0 500 560" preserveAspectRatio="none">
+          <path d="M250 260 C 140 200, 90 150, 40 90" class="net-line" />
+          <path d="M250 260 C 360 190, 400 140, 440 80" class="net-line" />
+          <path d="M250 260 C 150 340, 100 400, 55 470" class="net-line" />
+          <path d="M250 260 C 350 330, 400 390, 445 460" class="net-line" />
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES / WHAT I BRING ============ -->
+  <section class="section" id="about">
+    <div class="section-head">
+      <p class="section-kicker">What I Bring</p>
+      <h2>Everything a Team Needs<br>From a <span class="text-accent">Junior Technical Support</span></h2>
+    </div>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="feature-icon">📶</div>
+        <h3>Networking Basics</h3>
+        <p>Solid understanding of LAN setup, IP addressing, and network sharing gained through hands-on training and internship work.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🧩</div>
+        <h3>Troubleshooting</h3>
+        <p>Comfortable diagnosing and resolving hardware and software issues quickly, keeping downtime to a minimum.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💻</div>
+        <h3>System Maintenance</h3>
+        <p>Skilled in OS installation (Windows/Linux), software configuration, and computer assembly &amp; maintenance.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">⚡</div>
+        <h3>Fast &amp; Reliable</h3>
+        <p>Detail-oriented and a quick learner, ready to provide effective support in a fast-paced professional IT environment.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE / TERMINAL MOCKUP ============ -->
+  <section class="section experience" id="experience">
+    <div class="experience-inner">
+      <div class="experience-visual">
+        <div class="terminal">
+          <div class="terminal-bar">
+            <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+            <span class="terminal-title">internship_log.sh</span>
+          </div>
+          <div class="terminal-body">
+            <p><span class="prompt">$</span> whoami</p>
+            <p class="out">IT Support &amp; Administrative Operations Intern</p>
+            <p><span class="prompt">$</span> cat role.txt</p>
+            <p class="out">SMK Hasyim Asy'ari Bojong — Jun 2025 to Sep 2025</p>
+            <p><span class="prompt">$</span> ./daily_tasks.sh --run</p>
+            <p class="out"><span class="check">✔</span> Monitored network connectivity &amp; stability</p>
+            <p class="out"><span class="check">✔</span> Hardware &amp; software troubleshooting</p>
+            <p class="out"><span class="check">✔</span> Document handling &amp; data processing</p>
+            <p class="out"><span class="check">✔</span> Accurate, detail-focused data entry</p>
+            <p class="out"><span class="check">✔</span> Supported daily operations on time</p>
+            <p class="out"><span class="check">✔</span> Collaborated across IT &amp; admin teams</p>
+            <p><span class="prompt">$</span> <span class="cursor-blink">_</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="experience-copy">
+        <p class="eyebrow-tag">Inside My Internship</p>
+        <h2>My Playbook for<br><span class="text-accent">Real-World IT Support</span></h2>
+        <ul class="check-list">
+          <li><span class="check-mark">✔</span> Assisted in basic network management &amp; monitoring</li>
+          <li><span class="check-mark">✔</span> Performed hardware &amp; software troubleshooting</li>
+          <li><span class="check-mark">✔</span> Managed administrative tasks &amp; document handling</li>
+          <li><span class="check-mark">✔</span> Delivered accurate, on-time daily support</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Let's Work Together <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS BAR ============ -->
+  <section class="stats-bar" id="skills">
+    <div class="stats-inner">
+      <div class="stats-left">
+        <p class="section-kicker light">Trusted Foundation</p>
+        <h2>Skills, Training &amp;<br>Certification</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat">
+          <span class="stat-number">2026</span>
+          <span class="stat-label">Graduation Year</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">1</span>
+          <span class="stat-label">BNSP Certification</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">4</span>
+          <span class="stat-label">Months Internship</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">10+</span>
+          <span class="stat-label">Technical Skills</span>
+        </div>
+      </div>
+    </div>
+    <div class="skills-pills">
+      <span>Troubleshooting Hardware &amp; Software</span>
+      <span>OS Installation (Windows/Linux)</span>
+      <span>Software Installation &amp; Configuration</span>
+      <span>Computer Maintenance &amp; Assembly</span>
+      <span>Basic Networking (LAN, IP, Sharing)</span>
+      <span>Microsoft Office (Word, Excel, PowerPoint)</span>
+      <span>Time Management &amp; Teamwork</span>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION / QUOTE ============ -->
+  <section class="section quote-section" id="education">
+    <div class="quote-card">
+      <span class="quote-mark">“</span>
+      <p class="quote-text">Detail-oriented, quick learner, and ready to provide effective technical support in a professional IT environment.</p>
+      <div class="quote-author">
+        <img src="profile.png" alt="Cicih Paramita" class="quote-avatar">
+        <div>
+          <p class="quote-name">Cicih Paramita</p>
+          <p class="quote-role">Computer Network Engineering &amp; Telecommunications</p>
+        </div>
+      </div>
+    </div>
+    <div class="edu-card">
+      <p class="section-kicker">Education</p>
+      <h3>SMK Hasyim Asy'ari Bojong</h3>
+      <p class="edu-major">Major in Computer Network Engineering and Telecommunications</p>
+      <p class="edu-period">July 2023 – 2026</p>
+      <div class="edu-cert">
+        <span class="cert-icon">🏅</span>
+        <div>
+          <p class="cert-title">Sertifikat Kompetensi Junior Technical Support</p>
+          <p class="cert-issuer">Badan Nasional Sertifikasi Profesi (BNSP)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA / CONTACT ============ -->
+  <section class="cta" id="contact">
+    <div class="cta-card">
+      <div class="cta-copy">
+        <p class="section-kicker">Let's Connect</p>
+        <h2>Ready to Support Your<br>Team's IT Needs</h2>
+        <p class="cta-desc">Open for Junior Technical Support opportunities. Reach out and let's talk about how I can help.</p>
+      </div>
+      <div class="cta-contacts">
+        <a href="mailto:ciciparamita6508@gmail.com" class="contact-row">
+          <span class="contact-icon">✉️</span>
+          <span>ciciparamita6508@gmail.com</span>
+        </a>
+        <a href="tel:081217467688" class="contact-row">
+          <span class="contact-icon">📞</span>
+          <span>0812-1746-7688</span>
+        </a>
+        <div class="contact-row">
+          <span class="contact-icon">📍</span>
+          <span>Dawuhan, Sirampog, Brebes</span>
+        </div>
+        <a href="mailto:ciciparamita6508@gmail.com" class="btn btn-primary btn-block">Send an Email <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <p class="logo">Cicih<span class="logo-dot">.</span>Paramita</p>
+      <p class="footer-tagline">Aspiring Junior Technical Support, ready to keep networks running and problems solved.</p>
+    </div>
+    <div class="footer-col">
+      <p class="footer-title">Quick Links</p>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+    </div>
+    <div class="footer-col">
+      <p class="footer-title">Contact</p>
+      <a href="mailto:ciciparamita6508@gmail.com">ciciparamita6508@gmail.com</a>
+      <a href="tel:081217467688">0812-1746-7688</a>
+      <span>Dawuhan, Sirampog, Brebes</span>
+    </div>
+  </div>
+  <p class="footer-copy">© 2026 Cicih Paramita. Built with care.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
